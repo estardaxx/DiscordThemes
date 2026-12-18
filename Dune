@@ -15,7 +15,7 @@
   --SKIN-author: "Custom";
   
   /* Wallpaper */
-  --SKIN-wallpaper: url("https://i.imgur.com/n28cZOL.jpeg");
+  --SKIN-wallpaper: url("https://i.imgur.com/n28cZOL.jpg");
   --SKIN-wallpaper-opacity: 1.0;
 }
 
